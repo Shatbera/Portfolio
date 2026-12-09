@@ -103,66 +103,62 @@
 
         <section class="contribution border-top border-secondary mt-4" aria-labelledby="overview-heading">
             <h2 class="text-uppercase mb-4" id="overview-heading">Project overview</h2>
-            <div class="col-xl-8 mx-auto">
-                <p>
-                    Day Planner keeps the planning horizon to two days. Swipe between Today and Tomorrow, leave tasks
-                    unscheduled until you know when they fit, or give them a time block. The Today view shows what’s in
-                    progress, how much time is left in that block, and what you’ve already completed.
-                </p>
-                <p>
-                    The AI review shown above starts with a saved 9:30 stand-up. The planner proposes time for weekly
-                    planning, onboarding design, and a project update around it. Dashed outlines distinguish the proposed
-                    blocks from the saved one. You can edit a block directly, ask for a change in plain language, or discard
-                    the draft. Apply saves the accepted changes together.
-                </p>
+            <p>
+                Day Planner keeps the planning horizon to two days. Swipe between Today and Tomorrow, leave tasks
+                unscheduled until you know when they fit, or give them a time block. The Today view shows what’s in
+                progress, how much time is left in that block, and what you’ve already completed.
+            </p>
+            <p>
+                The AI review shown above starts with a saved 9:30 stand-up. The planner proposes time for weekly
+                planning, onboarding design, and a project update around it. Dashed outlines distinguish the proposed
+                blocks from the saved one. You can edit a block directly, ask for a change in plain language, or discard
+                the draft. Apply saves the accepted changes together.
+            </p>
 
-                <h3 class="h5 text-light fw-bold mt-4">Core features</h3>
-                <ul>
-                    <li class="mb-2"><strong>Time blocking.</strong> Long-press an empty slot to add a block, then drag
-                        blocks to reschedule them in 15-minute increments.</li>
-                    <li class="mb-2"><strong>Now card.</strong> See the active task, its time range, and the time
-                        remaining. Complete or edit it directly from the card.</li>
-                    <li class="mb-2"><strong>AI-assisted planning.</strong> Describe a new schedule or ask to revise an
-                        existing one. Review suggested additions, moves, duration changes, and removals before saving.</li>
-                    <li><strong>On-device schedule.</strong> Add, edit, complete, and reschedule items locally. The app
-                        follows the system’s light and dark appearance and supports Dynamic Type.</li>
-                </ul>
-            </div>
+            <h3 class="h5 text-light fw-bold mt-4">Core features</h3>
+            <ul>
+                <li class="mb-2"><strong>Time blocking.</strong> Long-press an empty slot to add a block, then drag
+                    blocks to reschedule them in 15-minute increments.</li>
+                <li class="mb-2"><strong>Now card.</strong> See the active task, its time range, and the time
+                    remaining. Complete or edit it directly from the card.</li>
+                <li class="mb-2"><strong>AI-assisted planning.</strong> Describe a new schedule or ask to revise an
+                    existing one. Review suggested additions, moves, duration changes, and removals before saving.</li>
+                <li><strong>On-device schedule.</strong> Add, edit, complete, and reschedule items locally. The app
+                    follows the system’s light and dark appearance and supports Dynamic Type.</li>
+            </ul>
         </section>
 
         <section class="contribution border-top border-secondary mt-4" aria-labelledby="contribution-heading">
             <h2 class="text-uppercase mb-4" id="contribution-heading">Contribution summary</h2>
-            <div class="col-xl-8 mx-auto">
-                <h3 class="h5 text-light fw-bold mt-4">Native iOS interface</h3>
-                <p>
-                    I built the Today and Tomorrow pager, timeline, and task editors in SwiftUI. The timeline maps real
-                    start times and durations to the vertical layout, including gaps between blocks. During a drag, it
-                    previews the new slot, scrolls near the viewport edges, and checks whether the move would create an
-                    overlap.
-                </p>
+            <h3 class="h5 text-light fw-bold mt-4">Native iOS interface</h3>
+            <p>
+                I built the Today and Tomorrow pager, timeline, and task editors in SwiftUI. The timeline maps real
+                start times and durations to the vertical layout, including gaps between blocks. During a drag, it
+                previews the new slot, scrolls near the viewport edges, and checks whether the move would create an
+                overlap.
+            </p>
 
-                <h3 class="h5 text-light fw-bold mt-4">Scheduling and persistence</h3>
-                <p>
-                    I kept SwiftData writes in one store that checks scheduling rules before saving. Add and edit sheets
-                    hold temporary drafts. A failed save rolls back the write and keeps the draft available. Applying an AI
-                    plan rechecks the affected blocks against the current schedule and saves the batch together.
-                </p>
+            <h3 class="h5 text-light fw-bold mt-4">Scheduling and persistence</h3>
+            <p>
+                I kept SwiftData writes in one store that checks scheduling rules before saving. Add and edit sheets
+                hold temporary drafts. A failed save rolls back the write and keeps the draft available. Applying an AI
+                plan rechecks the affected blocks against the current schedule and saves the batch together.
+            </p>
 
-                <h3 class="h5 text-light fw-bold mt-4">AI integration</h3>
-                <p>
-                    I built a Node.js backend that sends the planning request and its scheduling context to the OpenAI
-                    Responses API. It validates the structured reply for invalid times and overlapping blocks before
-                    returning a draft. If a request is ambiguous, the app can ask a follow-up question and carry the answer
-                    into the same plan. The OpenAI API key stays on the server.
-                </p>
+            <h3 class="h5 text-light fw-bold mt-4">AI integration</h3>
+            <p>
+                I built a Node.js backend that sends the planning request and its scheduling context to the OpenAI
+                Responses API. It validates the structured reply for invalid times and overlapping blocks before
+                returning a draft. If a request is ambiguous, the app can ask a follow-up question and carry the answer
+                into the same plan. The OpenAI API key stays on the server.
+            </p>
 
-                <h3 class="h5 text-light fw-bold mt-4">Testing</h3>
-                <p>
-                    I covered scheduling boundaries, overlap rejection, and SwiftData rollback with focused tests. UI
-                    flows exercise day switching, editing, cancellation, and applying or discarding an AI draft. A local
-                    HTTP fixture makes those AI flows reproducible.
-                </p>
-            </div>
+            <h3 class="h5 text-light fw-bold mt-4">Testing</h3>
+            <p>
+                I covered scheduling boundaries, overlap rejection, and SwiftData rollback with focused tests. UI
+                flows exercise day switching, editing, cancellation, and applying or discarding an AI draft. A local
+                HTTP fixture makes those AI flows reproducible.
+            </p>
         </section>
     </main>
 
