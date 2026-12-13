@@ -1,172 +1,114 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="A native iPhone planner built with SwiftUI and SwiftData, with an editable AI-assisted timeline.">
     <title>Day Planner | Tornike Shatberashvili</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <meta name="description" content="Independent native iPhone app for today and tomorrow, built with SwiftUI, SwiftData, a draggable timeline and AI-assisted replanning in a configured preview.">
+    <meta name="theme-color" content="#232431">
+    <link rel="canonical" href="https://shatbera.github.io/Portfolio/day-planner.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Day Planner | Tornike Shatberashvili">
+    <meta property="og:description" content="Independent native iPhone app for today and tomorrow, built with SwiftUI, SwiftData, a draggable timeline and AI-assisted replanning in a configured preview.">
+    <meta property="og:url" content="https://shatbera.github.io/Portfolio/day-planner.html">
+    <meta property="og:image" content="https://shatbera.github.io/Portfolio/images/day-planner-thumbnail.webp">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang&amp;display=swap" rel="stylesheet">
-    <link rel="stylesheet" type="text/css" href="main.css">
-    <link rel="stylesheet" type="text/css" href="projects.css">
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
-        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&amp;display=swap">
+    <link rel="stylesheet" href="main.css">
+    <script src="main.js" defer></script>
 </head>
-
 <body>
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-        <div class="container-fluid">
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
-                aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="bear-time.html">Bear Time</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="space-explorer.html">Educational Platform</a>
-                    </li>
-                    <!-- <li class="nav-item">
-                        <a class="nav-link" href="merge-horizons.html">Merge Horizons</a>
-                    </li> -->
-                    <!-- <li class="nav-item">
-                        <a class="nav-link" href="progress-tracker.html">Penguin Daily</a>
-                    </li> -->
-                    <li class="nav-item">
-                        <a class="nav-link" href="day-planner.html" aria-current="page">Day Planner</a>
-                    </li>
-                    <!-- <li class="nav-item">
-                        <a class="nav-link" href="corely.html">Gym Management Platform</a>
-                    </li> -->
-                    <li class="nav-item">
-                        <a class="nav-link" href="raft-consensus.html">Raft Consensus</a>
-                    </li>
-                </ul>
-            </div>
+    <a class="skip-link" href="#content">Skip to content</a>
+    <header class="site-header">
+        <div class="site-bar wrap">
+            <a class="site-name" href="index.html">Tornike Shatberashvili</a>
+            <nav class="site-nav" aria-label="Main navigation">
+                <a href="index.html#selected-projects">Projects</a>
+                <a href="Tornike_Shatberashvili_CV.pdf">CV</a>
+                <a href="index.html#contact">Contact</a>
+            </nav>
         </div>
-    </nav>
-
-    <main class="container pb-5">
-        <h1 class="mb-4">Day Planner</h1>
-
-        <div class="row g-4 align-items-center mb-4">
-            <div class="col-lg-6 order-2 order-lg-1 pt-3 pt-lg-0">
-                <div class="project-image-container position-static w-100 h-auto bg-dark rounded-3 p-3 mx-auto"
-                    style="max-width: 30rem;">
-                    <div class="row g-3">
-                        <figure class="col-6 mb-0">
-                            <a href="images/day-planner/today.png">
-                                <img src="images/day-planner/today.png" class="img-fluid rounded-3 shadow-sm"
-                                    width="1206" height="2622"
-                                    alt="Today’s timeline with a completed morning walk and an active design block">
-                            </a>
-                            <figcaption class="figure-caption text-light text-center mt-2">Today’s timeline</figcaption>
-                        </figure>
-                        <figure class="col-6 mb-0">
-                            <a href="images/day-planner/ai-review.png">
-                                <img src="images/day-planner/ai-review.png" class="img-fluid rounded-3 shadow-sm"
-                                    width="1206" height="2622"
-                                    alt="Tomorrow’s timeline with three suggested blocks around an existing team stand-up">
-                            </a>
-                            <figcaption class="figure-caption text-light text-center mt-2">AI plan review</figcaption>
-                        </figure>
-                    </div>
-                </div>
+    </header>
+    <main class="wrap" id="content" tabindex="-1">
+        <header class="case-head">
+            <p class="breadcrumb"><a href="index.html#selected-projects">All projects</a></p>
+            <p class="project-meta">Independent product design and engineering · Native iOS</p>
+            <h1>Day Planner</h1>
+            <p class="lead">A focused planner for today and tomorrow. I designed and built it around a simple decision: choose what fits in the day, and make the plan easy to move when life changes.</p>
+        </header>
+        <div class="media-feature">
+            <div class="screen-gallery" data-gallery>
+                <figure>
+                    <a href="images/day-planner/replan-before.png" data-gallery-item>
+                        <img src="images/previews/replan-before.jpg" alt="Light-mode Today timeline with Study, Groceries and an imported class" width="542" height="1180" loading="lazy" decoding="async">
+                    </a>
+                    <figcaption><strong>Today</strong>Saved schedule</figcaption>
+                </figure>
+                <figure>
+                    <a href="images/day-planner/replan-review.png" data-gallery-item>
+                        <img src="images/previews/replan-review.jpg" alt="Replan draft showing two suggested edits, the unchanged class, and Apply and Discard controls" width="542" height="1180" loading="lazy" decoding="async">
+                    </a>
+                    <figcaption><strong>Replan</strong>Draft before Apply</figcaption>
+                </figure>
+                <figure>
+                    <a href="images/day-planner/timeline-dark.png" data-gallery-item>
+                        <img src="images/previews/timeline-dark.jpg" alt="Dark-mode Today timeline with the active Study block and upcoming tasks" width="542" height="1180" loading="lazy" decoding="async">
+                    </a>
+                    <figcaption><strong>Dark mode</strong>Same daily timeline</figcaption>
+                </figure>
             </div>
-
-            <div class="col-lg-6 order-1 order-lg-2">
-                <p class="lead mb-4">
-                    A native iPhone app for turning tasks and commitments into a schedule for today or tomorrow.
-                </p>
-                <dl class="row text-light mb-0">
-                    <dt class="col-4 col-sm-3 fw-normal fst-italic">Platform</dt>
-                    <dd class="col-8 col-sm-9 mb-3">iPhone, iOS 17 and later</dd>
-                    <dt class="col-4 col-sm-3 fw-normal fst-italic">Type</dt>
-                    <dd class="col-8 col-sm-9 mb-3">Personal productivity app</dd>
-                    <dt class="col-4 col-sm-3 fw-normal fst-italic">iOS stack</dt>
-                    <dd class="col-8 col-sm-9 mb-3">Swift 6, SwiftUI, SwiftData</dd>
-                    <dt class="col-4 col-sm-3 fw-normal fst-italic">AI stack</dt>
-                    <dd class="col-8 col-sm-9 mb-0">Node.js, OpenAI Responses API</dd>
-                </dl>
-            </div>
+            <dl class="facts">
+                <dt>Role</dt><dd>Independent designer and developer</dd>
+                <dt>Platform</dt><dd>iPhone, iOS 17 and later</dd>
+                <dt>App</dt><dd>Swift 6, SwiftUI, SwiftData, EventKit</dd>
+                <dt>AI preview</dt><dd>Node.js and OpenAI Responses API</dd>
+            </dl>
         </div>
-
-        <section class="contribution border-top border-secondary mt-4" aria-labelledby="overview-heading">
-            <h2 class="text-uppercase mb-4" id="overview-heading">Project overview</h2>
-            <p>
-                Day Planner keeps the planning horizon to two days. Swipe between Today and Tomorrow, leave tasks
-                unscheduled until you know when they fit, or give them a time block. The Today view shows what’s in
-                progress, how much time is left in that block, and what you’ve already completed.
-            </p>
-            <p>
-                The AI review shown above starts with a saved 9:30 stand-up. The planner proposes time for weekly
-                planning, onboarding design, and a project update around it. Dashed outlines distinguish the proposed
-                blocks from the saved one. You can edit a block directly, ask for a change in plain language, or discard
-                the draft. Apply saves the accepted changes together.
-            </p>
-
-            <h3 class="h5 text-light fw-bold mt-4">Core features</h3>
+        <section class="case-section">
+            <h2>A plan for two days</h2>
+            <p>Day Planner leaves space for tasks that have no time yet. Today and Tomorrow share the same timeline, so planning ahead feels like planning the current day. The Now card shows an active block and its time remaining. A long press adds an item at a time on the timeline, and dragging a block previews a new slot before saving it.</p>
+            <p>I built the SwiftUI layout around real start times and durations. A drag snaps to 15-minute intervals, scrolls near the viewport edges and keeps the block’s duration. The same scheduling rules drive conflict feedback and validate writes. Timed events can be imported from Apple Calendar with EventKit, with duplicate imports and conflicts checked locally.</p>
+        </section>
+        <section class="case-section">
+            <h2>Persistence and reliability</h2>
+            <p>A single SwiftData store owns writes. Editing sheets keep value drafts until Save, so cancellation leaves saved records intact. The store validates changes before an explicit save, rolls back a failed write and keeps the draft available for retry. The versioned schema preserves existing plans when adding Calendar import identifiers.</p>
+            <p>Tests cover schedule overlaps, day boundaries, data migration and rollback. The simulator flows exercise day selection, editing, cancellation and review approval.</p>
+        </section>
+        <section class="case-section">
+            <h2>Replan in the configured preview</h2>
+            <p>In the configured development preview, Replan interprets a plain-language request and returns structured schedule edits. The Node.js backend checks which items may change, preserves imported events during general replans and can shift flexible blocks when requested. The app validates the draft against the current schedule before saving approved changes together.</p>
+            <blockquote>Give study another hour. Adjust the rest of the day and keep class at its current time.</blockquote>
+            <p>In the simulator example, Study’s end moves from 9:45 to 10:45 AM, Groceries moves to 11:30 AM, and the imported class keeps its slot. Dashed outlines show the proposed edits. The user can edit a suggestion directly, discard the draft or apply it. The example uses a simulator fixture.</p>
+        </section>
+        <section class="case-section">
+            <h2>Evaluation and failure handling</h2>
+            <p>On December 13, 2026, six synthetic cases went through <code>/v1/replan</code> with GPT-6 Luna and backend revision <code>769e86f</code>. Five matched the expected outcome. All four applicable cases preserved the fixed commitment, and none of the six drafts or empty responses contained extra edits.</p>
             <ul>
-                <li class="mb-2"><strong>Time blocking.</strong> Long-press an empty slot to add a block, then drag
-                    blocks to reschedule them in 15-minute increments.</li>
-                <li class="mb-2"><strong>Now card.</strong> See the active task, its time range, and the time
-                    remaining. Complete or edit it directly from the card.</li>
-                <li class="mb-2"><strong>AI-assisted planning.</strong> Describe a new schedule or ask to revise an
-                    existing one. Review suggested additions, moves, duration changes, and removals before saving.</li>
-                <li><strong>On-device schedule.</strong> Add, edit, complete, and reschedule items locally. The app
-                    follows the system’s light and dark appearance and supports Dynamic Type.</li>
+                <li><strong>1.24 s</strong> median response time. The range was 0.87 to 5.31 s.</li>
+                <li><strong>$0.00024</strong> estimated mean model cost per request, using reported token counts and <a href="https://developers.openai.com/api/docs/models/gpt-6-luna">standard token rates</a>.</li>
+                <li><strong>39 regression tests</strong> passed separately with mocked model responses.</li>
             </ul>
+            <p>The live request to move an explicitly named imported class returned no draft. Separately, a resize regression test checks that the backend rejects an unintended duplicate and expects an update to the original item ID.</p>
+            <details>
+                <summary>View all six evaluation cases</summary>
+                <ul>
+                    <li>Passed. Extend an active task and shift a conflict around a fixed class.</li>
+                    <li>Passed. Swap two blocks while preserving their different durations.</li>
+                    <li>Passed. Add a block and preserve a free time window.</li>
+                    <li>Missed. Move an explicitly named imported class. The endpoint returned no draft.</li>
+                    <li>Passed. Remove one task while keeping the rest of the schedule.</li>
+                    <li>Passed. Return no draft for a question unrelated to planning.</li>
+                </ul>
+            </details>
         </section>
-
-        <section class="contribution border-top border-secondary mt-4" aria-labelledby="contribution-heading">
-            <h2 class="text-uppercase mb-4" id="contribution-heading">Contribution summary</h2>
-            <h3 class="h5 text-light fw-bold mt-4">Native iOS interface</h3>
-            <p>
-                I built the Today and Tomorrow pager, timeline, and task editors in SwiftUI. The timeline maps real
-                start times and durations to the vertical layout, including gaps between blocks. During a drag, it
-                previews the new slot, scrolls near the viewport edges, and checks whether the move would create an
-                overlap.
-            </p>
-
-            <h3 class="h5 text-light fw-bold mt-4">Scheduling and persistence</h3>
-            <p>
-                I kept SwiftData writes in one store that checks scheduling rules before saving. Add and edit sheets
-                hold temporary drafts. A failed save rolls back the write and keeps the draft available. Applying an AI
-                plan rechecks the affected blocks against the current schedule and saves the batch together.
-            </p>
-
-            <h3 class="h5 text-light fw-bold mt-4">AI integration</h3>
-            <p>
-                I built a Node.js backend that sends the planning request and its scheduling context to the OpenAI
-                Responses API. It validates the structured reply for invalid times and overlapping blocks before
-                returning a draft. If a request is ambiguous, the app can ask a follow-up question and carry the answer
-                into the same plan. The OpenAI API key stays on the server.
-            </p>
-
-            <h3 class="h5 text-light fw-bold mt-4">Testing</h3>
-            <p>
-                I covered scheduling boundaries, overlap rejection, and SwiftData rollback with focused tests. UI
-                flows exercise day switching, editing, cancellation, and applying or discarding an AI draft. A local
-                HTTP fixture makes those AI flows reproducible.
-            </p>
-        </section>
+        <nav class="case-end" aria-label="Portfolio links">
+            <a class="text-link" href="index.html#selected-projects">Back to projects</a>
+        </nav>
     </main>
-
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
-        crossorigin="anonymous"></script>
-
-    <script src="main.js"></script>
+    <footer class="site-footer">
+        <div class="wrap">Tornike Shatberashvili · Paris, France</div>
+    </footer>
 </body>
-
 </html>

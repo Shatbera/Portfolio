@@ -1,189 +1,75 @@
-<!DOCTYPE html>
-<html>
-
+<!doctype html>
+<html lang="en">
 <head>
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1" />
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Penguin Daily | Tornike Shatberashvili</title>
+    <meta name="description" content="Archived full-stack productivity application for time blocking, goals, habit tracking and AI-generated daily coaching.">
+    <meta name="robots" content="noindex">
+    <meta name="theme-color" content="#232431">
+    <link rel="canonical" href="https://shatbera.github.io/Portfolio/progress-tracker.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Penguin Daily | Tornike Shatberashvili">
+    <meta property="og:description" content="Archived full-stack productivity application for time blocking, goals, habit tracking and AI-generated daily coaching.">
+    <meta property="og:url" content="https://shatbera.github.io/Portfolio/progress-tracker.html">
+    <meta property="og:image" content="https://shatbera.github.io/Portfolio/images/progress-tracker-thumbnail.png">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang&display=swap" rel="stylesheet">
-    <link rel="stylesheet" type="text/css" href="main.css">
-    <link rel="stylesheet" type="text/css" href="projects.css">
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
-        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&amp;display=swap">
+    <link rel="stylesheet" href="main.css">
+    <script src="main.js" defer></script>
 </head>
-
 <body>
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-        <div class="container-fluid">
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
-                aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="bear-time.html">Bear Time</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="space-explorer.html">Educational Platform</a>
-                    </li>
-                    <!-- <li class="nav-item">
-                        <a class="nav-link" href="merge-horizons.html">Merge Horizons</a>
-                    </li> -->
-                    <!-- <li class="nav-item">
-                        <a class="nav-link" href="progress-tracker.html">Penguin Daily</a>
-                    </li> -->
-                    <li class="nav-item">
-                        <a class="nav-link" href="day-planner.html">Day Planner</a>
-                    </li>
-                    <!-- <li class="nav-item">
-                        <a class="nav-link" href="corely.html">Gym Management Platform</a>
-                    </li> -->
-                    <li class="nav-item">
-                        <a class="nav-link" href="raft-consensus.html">Raft Consensus</a>
-                    </li>
-                </ul>
-            </div>
+    <a class="skip-link" href="#content">Skip to content</a>
+    <header class="site-header">
+        <div class="site-bar wrap">
+            <a class="site-name" href="index.html">Tornike Shatberashvili</a>
+            <nav class="site-nav" aria-label="Main navigation">
+                <a href="index.html#selected-projects">Projects</a>
+                <a href="Tornike_Shatberashvili_CV.pdf">CV</a>
+                <a href="index.html#contact">Contact</a>
+            </nav>
         </div>
-    </nav>
-
-    <div class="container">
-        <h1>Penguin Daily <a href="https://www.getpenguindaily.com/" target="_blank" class="btn btn-primary ms-2" style="vertical-align: middle;">Visit Website →</a></h1>
-        <div class="badges">
-            <a href="https://github.com/Shatbera/personal-progress-tracker" target="_blank">
-                <img alt='View on GitHub' src="images/github.png" />
-            </a>
+    </header>
+    <main class="wrap" id="content" tabindex="-1">
+        <header class="case-head">
+            <p class="breadcrumb"><a href="index.html#selected-projects">All projects</a></p>
+            <p class="project-meta">Project archive · Full-stack web application</p>
+            <h1>Penguin Daily</h1>
+            <p class="lead">A daily productivity app for time blocks, goal and habit tracking, and reflections. It can generate a coaching tip from the day’s plan, completed tasks, mood and reflection.</p>
+        <div class="actions"><a href="https://www.getpenguindaily.com/">Visit website</a><a href="https://github.com/Shatbera/personal-progress-tracker">View source on GitHub</a></div>
+        </header>
+        <section class="gallery-section"><h2>Project screenshots</h2>
+        <div class="image-gallery" data-gallery>
+            <figure>
+                <a href="images/progress-tracker/product.png" data-gallery-item><img src="images/progress-tracker/product.png" alt="Penguin Daily overview" width="1804" height="1014" loading="lazy" decoding="async"></a>
+                <figcaption>Penguin Daily overview</figcaption>
+            </figure>
+            <figure>
+                <a href="images/progress-tracker/dashboard.png" data-gallery-item><img src="images/progress-tracker/dashboard.png" alt="Progress dashboard" width="1804" height="1014" loading="lazy" decoding="async"></a>
+                <figcaption>Progress dashboard</figcaption>
+            </figure>
+            <figure>
+                <a href="images/progress-tracker/day-plan.png" data-gallery-item><img src="images/progress-tracker/day-plan.png" alt="Day planning view" width="1804" height="1014" loading="lazy" decoding="async"></a>
+                <figcaption>Day planning view</figcaption>
+            </figure>
+            <figure>
+                <a href="images/progress-tracker/day-track.png" data-gallery-item><img src="images/progress-tracker/day-track.png" alt="Daily habit tracking" width="1804" height="1014" loading="lazy" decoding="async"></a>
+                <figcaption>Daily habit tracking</figcaption>
+            </figure>
         </div>
-        <br>
-        <div class="video-container">
-            <div id="progressTrackerCarousel" class="project-image-container carousel slide mb-4" data-bs-ride="carousel">
-                <div class="carousel-inner">
-                    <div class="carousel-item active">
-                        <img src="images/progress-tracker/product.png" class="d-block w-100" alt="Penguin Daily overview">
-                    </div>
-                    <div class="carousel-item">
-                        <img src="images/progress-tracker/dashboard.png" class="d-block w-100" alt="Dashboard">
-                    </div>
-                    <div class="carousel-item">
-                        <img src="images/progress-tracker/day-plan.png" class="d-block w-100" alt="Day Plan">
-                    </div>
-                    <div class="carousel-item">
-                        <img src="images/progress-tracker/day-track.png" class="d-block w-100" alt="Daily Track">
-                    </div>
-                </div>
-                <button class="carousel-control-prev" type="button" data-bs-target="#progressTrackerCarousel"
-                    data-bs-slide="prev">
-                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                    <span class="visually-hidden">Previous</span>
-                </button>
-                <button class="carousel-control-next" type="button" data-bs-target="#progressTrackerCarousel"
-                    data-bs-slide="next">
-                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                    <span class="visually-hidden">Next</span>
-                </button>
-            </div>
-        </div>
-
-        <div class="game-info">
-            <p data-label="Platform:">Web</p>
-            <p data-label="Type:">Full-Stack Application</p>
-            <p data-label="Stack:">NestJS + Next.js + PostgreSQL</p>
-            <p data-label="Status:">Active Development</p>
-        </div>
-
-        <div class="contribution">
-            <h2>PROJECT OVERVIEW</h2>
-            <br>
-
-            <p><strong>Description</strong></p>
-            <p>
-                A full-stack daily productivity app for structuring your day, managing personal goals, and building better habits — with <strong>AI-powered daily coaching insights</strong>. 
-                Penguin Daily enables users to set quests, plan their day in time blocks, track habit streaks, and receive personalized coaching tips generated by OpenAI based on their daily plan and reflection.
-            </p>
-
-            <p><strong>Key Features</strong></p>
-            <ul>
-                <li><strong>AI Daily Coaching:</strong> OpenAI-generated personalized coaching tip each day, based on your scheduled time blocks, completed tasks, mood, and end-of-day reflection.</li>
-                <li><strong>Day Planning:</strong> Schedule time blocks throughout the day, attach quests to each block, and toggle completion as you go.</li>
-                <li><strong>Quest Management:</strong> Create and manage two types of quests — Simple Goals for one-off tasks and Daily Tracks for recurring habits.</li>
-                <li><strong>Progress Tracking:</strong> Log events (complete, fail, partial) to update quest points and maintain detailed progress history.</li>
-                <li><strong>Daily Habit Streaks:</strong> Track daily entries with streak counting and per-day logging for consistent habit building.</li>
-                <li><strong>Mood &amp; Reflection:</strong> Log your mood and a short reflection at the end of each day to feed into AI insights.</li>
-                <li><strong>Quest Categories:</strong> Organize quests using built-in or custom categories for better management.</li>
-                <li><strong>Dashboard Analytics:</strong> View aggregated statistics, recent activity, and personal progress overview.</li>
-                <li><strong>JWT Authentication:</strong> Secure user authentication and authorization with token-based system.</li>
-            </ul>
-
-            <p><strong>Technical Architecture</strong></p>
-            <ul>
-                <li><strong>Backend (NestJS):</strong> RESTful API with modular architecture separating concerns across authentication, quests, categories, events, and dashboard modules.</li>
-                <li><strong>Database (PostgreSQL):</strong> Relational database with TypeORM for entity management, migrations, and complex queries.</li>
-                <li><strong>Frontend (Next.js 13+):</strong> Server-side rendering with App Router, React Server Components, and Server Actions for seamless API communication.</li>
-                <li><strong>Type Safety:</strong> Full TypeScript implementation across both frontend and backend for enhanced developer experience and code reliability.</li>
-            </ul>
-
-            <p><strong>Backend Development</strong></p>
-            <ul>
-                <li>Built RESTful API with NestJS following SOLID principles and clean architecture patterns.</li>
-                <li>Implemented JWT-based authentication system with secure password hashing and token management.</li>
-                <li>Designed normalized PostgreSQL schema with proper relationships and constraints using TypeORM.</li>
-                <li>Created comprehensive CRUD operations for quests, categories, events, and daily tracking.</li>
-                <li>Developed aggregation queries for dashboard statistics and recent activity feeds.</li>
-                <li>Implemented database seeding script for development and testing environments.</li>
-            </ul>
-
-            <p><strong>Frontend Development</strong></p>
-            <ul>
-                <li>Built modern UI with Next.js 13+ App Router and React Server Components for optimal performance.</li>
-                <li>Implemented Server Actions for type-safe API communication without manual endpoint management.</li>
-                <li>Created responsive layouts for authentication flows, dashboard overview, and quest management pages.</li>
-                <li>Designed intuitive UX for quest creation, progress logging, and daily habit tracking.</li>
-                <li>Developed real-time updates for quest statistics and dashboard metrics.</li>
-            </ul>
-
-            <p><strong>Development Practices</strong></p>
-            <ul>
-                <li><strong>Version Control:</strong> Git repository with structured commit history and branch management.</li>
-                <li><strong>Docker Integration:</strong> Containerized PostgreSQL database for consistent development environment.</li>
-                <li><strong>Code Quality:</strong> TypeScript strict mode, ESLint configuration, and consistent code formatting.</li>
-                <li><strong>Documentation:</strong> Comprehensive README with setup instructions and project structure overview.</li>
-            </ul>
-
-            <p><strong>Technology Stack</strong></p>
-            <ul>
-                <li><strong>Backend Framework:</strong> NestJS 11 - Progressive Node.js framework with TypeScript support</li>
-                <li><strong>Frontend Framework:</strong> Next.js 16 - React framework with App Router and Server Components</li>
-                <li><strong>Database:</strong> PostgreSQL 16 - Robust relational database with advanced features</li>
-                <li><strong>ORM:</strong> TypeORM - Feature-rich ORM for TypeScript and JavaScript</li>
-                <li><strong>Language:</strong> TypeScript 5 - Strongly-typed superset of JavaScript</li>
-                <li><strong>Authentication:</strong> JWT (Passport) - JSON Web Tokens for secure authentication</li>
-                <li><strong>AI:</strong> OpenAI API - GPT-powered daily coaching insights</li>
-                <li><strong>Containerization:</strong> Docker - Containerized PostgreSQL for consistent development environment</li>
-            </ul>
-
-            <p><strong>Project Outcomes & Learning</strong></p>
-            <ul>
-                <li>Gained hands-on experience with modern full-stack development using NestJS and Next.js ecosystem.</li>
-                <li>Deepened understanding of REST API design, database schema design, and ORM best practices.</li>
-                <li>Learned advanced Next.js features including App Router, Server Components, and Server Actions.</li>
-                <li>Enhanced skills in authentication flows, JWT implementation, and secure password management.</li>
-                <li>Improved ability to architect scalable applications with clean separation of concerns.</li>
-            </ul>
-        </div>
-
-    </div>
-
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
-        crossorigin="anonymous"></script>
-
-    <script src="main.js"></script>
+        </section>
+        <section class="case-section">
+            <h2>Implementation</h2>
+            <p>I built a TypeScript application with Next.js, a NestJS API and PostgreSQL. The backend separates authentication, goals, categories, logging and dashboard queries. TypeORM handles data access and migrations, and Docker supports local database setup. The frontend uses the Next.js App Router, server components and server actions. Daily coaching uses the OpenAI API.</p>
+        </section>
+        <nav class="case-end" aria-label="Portfolio links">
+            <a class="text-link" href="index.html#selected-projects">Back to projects</a>
+        </nav>
+    </main>
+    <footer class="site-footer">
+        <div class="wrap">Tornike Shatberashvili · Paris, France</div>
+    </footer>
 </body>
-
 </html>

@@ -1,223 +1,129 @@
-<!DOCTYPE html>
-<html>
-
+<!doctype html>
+<html lang="en">
 <head>
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1" />
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Educational Game Platform | Tornike Shatberashvili</title>
+    <meta name="description" content="A Unity platform for space and ocean learning games, with reusable services, shared progress tracking and a multilingual interface.">
+    <meta name="theme-color" content="#232431">
+    <link rel="canonical" href="https://shatbera.github.io/Portfolio/space-explorer.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Educational Game Platform | Tornike Shatberashvili">
+    <meta property="og:description" content="A Unity platform for space and ocean learning games, with reusable services, shared progress tracking and a multilingual interface.">
+    <meta property="og:url" content="https://shatbera.github.io/Portfolio/space-explorer.html">
+    <meta property="og:image" content="https://shatbera.github.io/Portfolio/images/educational-platform-thumbnail.png">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang&display=swap" rel="stylesheet">
-    <link rel="stylesheet" type="text/css" href="main.css">
-    <link rel="stylesheet" type="text/css" href="projects.css">
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
-        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&amp;display=swap">
+    <link rel="stylesheet" href="main.css">
+    <script src="main.js" defer></script>
 </head>
-
 <body>
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-        <div class="container-fluid">
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
-                aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="bear-time.html">Bear Time</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="space-explorer.html">Educational Platform</a>
-                    </li>
-                    <!-- <li class="nav-item">
-                        <a class="nav-link" href="merge-horizons.html">Merge Horizons</a>
-                    </li> -->
-                    <!-- <li class="nav-item">
-                        <a class="nav-link" href="progress-tracker.html">Penguin Daily</a>
-                    </li> -->
-                    <li class="nav-item">
-                        <a class="nav-link" href="day-planner.html">Day Planner</a>
-                    </li>
-                    <!-- <li class="nav-item">
-                        <a class="nav-link" href="corely.html">Gym Management Platform</a>
-                    </li> -->
-                    <li class="nav-item">
-                        <a class="nav-link" href="raft-consensus.html">Raft Consensus</a>
-                    </li>
-                </ul>
-            </div>
+    <a class="skip-link" href="#content">Skip to content</a>
+    <header class="site-header">
+        <div class="site-bar wrap">
+            <a class="site-name" href="index.html">Tornike Shatberashvili</a>
+            <nav class="site-nav" aria-label="Main navigation">
+                <a href="index.html#selected-projects">Projects</a>
+                <a href="Tornike_Shatberashvili_CV.pdf">CV</a>
+                <a href="index.html#contact">Contact</a>
+            </nav>
         </div>
-    </nav>
-
-    <div class="container">
-
-        <h1>Educational Game Platform</h1>
-        <div class="badges">
-            <!-- <a href="https://play.google.com/store/apps/details?id=com.merge.builder.puzzle2048" target="_blank">
-                <img alt='Get it on Google Play' src="images/googleplay.png" />
-            </a> -->
-            <!-- <a href="https://apps.apple.com/ge/app/bear-time-farm-cook-games/id6446496106?platform=ipad" target="_blank">
-                <img alt="Download on the App Store" src="images/appstore.png">
-            </a> -->
-        </div>
-        <div class="badges">
-            <a href="https://github.com/Shatbera/LearningPlatform" target="_blank">
-                <img alt='View on GitHub' src="images/github.png" />
-            </a>
-        </div>
-        <br>
-        <div class="video-container">
-            <div id="spaceExplorerCarousel" class="project-image-container carousel slide mb-4" data-bs-ride="carousel">
-                <div class="carousel-inner">
-                    <div class="carousel-item active">
-                        <img src="images/platform/screenshot_1.png" class="d-block w-100">
-                    </div>
-                    <div class="carousel-item">
-                        <img src="images/platform/screenshot_2.png" class="d-block w-100">
-                    </div>
-                    <div class="carousel-item">
-                        <img src="images/platform/screenshot_3.png" class="d-block w-100">
-                    </div>
-                    <div class="carousel-item">
-                        <img src="images/platform/screenshot_4.png" class="d-block w-100">
-                    </div>
-                    <div class="carousel-item">
-                        <img src="images/platform/screenshot_5.png" class="d-block w-100">
-                    </div>
-                    <div class="carousel-item">
-                        <img src="images/platform/screenshot_6.png" class="d-block w-100">
-                    </div>
-                    <div class="carousel-item">
-                        <img src="images/platform/screenshot_7.png" class="d-block w-100">
-                    </div>
-                    <div class="carousel-item">
-                        <img src="images/platform/screenshot_8.png" class="d-block w-100">
-                    </div>
-                    <div class="carousel-item">
-                        <img src="images/platform/screenshot_9.png" class="d-block w-100">
-                    </div>
-                    <div class="carousel-item">
-                        <img src="images/platform/screenshot_10.png" class="d-block w-100">
-                    </div>
-                    <div class="carousel-item">
-                        <img src="images/platform/screenshot_11.png" class="d-block w-100">
-                    </div>
-                    <div class="carousel-item">
-                        <img src="images/platform/screenshot_12.png" class="d-block w-100">
-                    </div>
-                </div>
-                <button class="carousel-control-prev" type="button" data-bs-target="#spaceExplorerCarousel"
-                    data-bs-slide="prev">
-                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                    <span class="visually-hidden">Previous</span>
-                </button>
-                <button class="carousel-control-next" type="button" data-bs-target="#spaceExplorerCarousel"
-                    data-bs-slide="next">
-                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                    <span class="visually-hidden">Next</span>
-                </button>
-            </div>
-        </div>
-
-        <div class="game-info">
-            <p data-label="Platform:">Mobile</p>
-            <p data-label="Target Audience:">Children (6-12 years)</p>
-            <p data-label="Engine:">Unity</p>
-            <p data-label="Project Length:">4 Months</p>
-        </div>
-
-        <div class="contribution">
-            <h2>PROJECT OVERVIEW</h2>
-            <br>
-
-            <p><strong>Description</strong></p>
-            <p>
-                Educational game platform designed to teach children about space, ocean ecosystems, and wildlife through
-                three engaging mini-games.
-                The platform provides interactive learning experiences where children complete missions in different
-                environments to learn important
-                scientific concepts in an exciting and educational way.
-            </p>
-
-            <p><strong>Platform Mini-Games</strong></p>
+    </header>
+    <main class="wrap" id="content" tabindex="-1">
+        <header class="case-head">
+            <p class="breadcrumb"><a href="index.html#selected-projects">All projects</a></p>
+            <p class="project-meta">Educational games · Unity, C#</p>
+            <h1>Educational Game Platform</h1>
+            <p class="lead">I built a shared Unity platform for children ages 6 to 12. Space Explorer and Ocean Mysteries teach science through interactive missions.</p>
+        <div class="actions"><a href="https://github.com/Shatbera/LearningPlatform">View source on GitHub</a></div>
+        </header><section class="gallery-section"><h2>Platform screenshots</h2><div class="image-gallery" data-gallery>
+            <figure>
+                <a href="images/platform/screenshot_2.png" data-gallery-item>
+                    <img src="images/previews/educational-screenshot_2.jpg" alt="Space Explorer planet map showing Earth" width="720" height="405" loading="lazy" decoding="async">
+                </a>
+                <figcaption>Space Explorer planet map showing Earth</figcaption>
+            </figure>
+            <figure>
+                <a href="images/platform/screenshot_3.png" data-gallery-item>
+                    <img src="images/previews/educational-screenshot_3.jpg" alt="Collecting samples in the Earth mission" width="720" height="405" loading="lazy" decoding="async">
+                </a>
+                <figcaption>Collecting samples in the Earth mission</figcaption>
+            </figure>
+            <figure>
+                <a href="images/platform/screenshot_5.png" data-gallery-item>
+                    <img src="images/previews/educational-screenshot_5.jpg" alt="Ocean Mysteries underwater exploration" width="720" height="405" loading="lazy" decoding="async">
+                </a>
+                <figcaption>Ocean Mysteries underwater exploration</figcaption>
+            </figure>
+            <figure>
+                <a href="images/platform/screenshot_4.png" data-gallery-item>
+                    <img src="images/previews/educational-screenshot_4.jpg" alt="Collectible items in the ocean environment" width="720" height="405" loading="lazy" decoding="async">
+                </a>
+                <figcaption>Collectible items in the ocean environment</figcaption>
+            </figure>
+            <figure>
+                <a href="images/platform/screenshot_6.png" data-gallery-item>
+                    <img src="images/previews/educational-screenshot_6.jpg" alt="Sea turtle field guide" width="720" height="405" loading="lazy" decoding="async">
+                </a>
+                <figcaption>Sea turtle field guide</figcaption>
+            </figure>
+            <figure>
+                <a href="images/platform/screenshot_7.png" data-gallery-item>
+                    <img src="images/previews/educational-screenshot_7.jpg" alt="Ocean lab inventory and crab claw specimen" width="720" height="405" loading="lazy" decoding="async">
+                </a>
+                <figcaption>Ocean lab inventory and crab claw specimen</figcaption>
+            </figure>
+            <figure>
+                <a href="images/platform/screenshot_8.png" data-gallery-item>
+                    <img src="images/previews/educational-screenshot_8.jpg" alt="Earth atmosphere sample in the space lab" width="720" height="405" loading="lazy" decoding="async">
+                </a>
+                <figcaption>Earth atmosphere sample in the space lab</figcaption>
+            </figure>
+            <figure>
+                <a href="images/platform/screenshot_9.png" data-gallery-item>
+                    <img src="images/previews/educational-screenshot_9.jpg" alt="Space Explorer lab entrance" width="720" height="405" loading="lazy" decoding="async">
+                </a>
+                <figcaption>Space Explorer lab entrance</figcaption>
+            </figure>
+            <figure>
+                <a href="images/platform/screenshot_10.png" data-gallery-item>
+                    <img src="images/previews/educational-screenshot_10.jpg" alt="Visiting Saturn in Space Explorer" width="720" height="405" loading="lazy" decoding="async">
+                </a>
+                <figcaption>Visiting Saturn in Space Explorer</figcaption>
+            </figure>
+            <figure>
+                <a href="images/platform/screenshot_11.png" data-gallery-item>
+                    <img src="images/previews/educational-screenshot_11.jpg" alt="Saturn field guide" width="720" height="405" loading="lazy" decoding="async">
+                </a>
+                <figcaption>Saturn field guide</figcaption>
+            </figure>
+            <figure>
+                <a href="images/platform/screenshot_12.png" data-gallery-item>
+                    <img src="images/previews/educational-screenshot_12.jpg" alt="Collectible samples in a lava landscape" width="720" height="405" loading="lazy" decoding="async">
+                </a>
+                <figcaption>Collectible samples in a lava landscape</figcaption>
+            </figure>
+        </div></section>
+        <section class="case-section">
+            <h2>Reusable architecture</h2>
+            <p>I designed and implemented the platform independently. The mini-games share runtime services, assets and presentation patterns. ScriptableObject event channels decouple communication between systems, and a ScriptableObject service locator gives each game access to save, UI and audio services.</p>
+            <p>Shared local persistence tracks mission progress and achievements. The localization system loads translated text dynamically and supports language switching across the games.</p>
+        </section>
+        <section class="case-section">
+            <h2>Learning through missions</h2>
             <ul>
-                <li><strong>Space Explorer:</strong> Players travel across the solar system, visiting planets and
-                    completing missions to learn about planetary characteristics, atmosphere, and space science.</li>
-                <li><strong>Ocean Mysteries:</strong> Dive into underwater environments to explore marine life, coral
-                    reefs, and ocean ecosystems while completing conservation missions.</li>
-                <li><strong>Wildlife Adventure:</strong> Navigate jungle environments, encounter animals and plants, and
-                    learn about ecosystem balance through nature-based challenges.</li>
+                <li><strong>Space Explorer</strong> uses missions across the solar system to teach planetary science.</li>
+                <li><strong>Ocean Mysteries</strong> explores marine habitats and conservation.</li>
             </ul>
-
-            <p><strong>Project Ownership</strong></p>
-            <ul>
-                <li>Solo-developed educational game platform using Unity and C# with modular architecture for three
-                    distinct mini-games.</li>
-                <li>Designed, programmed, and produced all game systems, UI/UX, and educational content independently.
-                </li>
-            </ul>
-
-            <p><strong>Architecture & Systems</strong></p>
-            <ul>
-                <li>Modular design with reusable assets across mini-games to reduce development time and maintain
-                    consistency.</li>
-                <li>Implemented event-driven architecture using ScriptableObject-based Event Channels for decoupled
-                    system communication.</li>
-                <li>Built a Service Locator system via ScriptableObjects to manage runtime services (save system, UI,
-                    audio).</li>
-                <li>Comprehensive localization system with dynamic text loading and language switching capabilities.</li>
-                <li>Local data storage to track mission progress, player achievements, and educational milestones across
-                    all mini-games.</li>
-                <li>Performance optimization ensures smooth operation on various mobile devices and platforms.</li>
-            </ul>
-
-            <p><strong>Educational Features</strong></p>
-            <ul>
-                <li>Interactive missions designed to teach scientific concepts through problem-solving and exploration.
-                </li>
-                <li>Colorful, kid-friendly visual design with custom 2D sprites and animations tailored for children
-                    aged 6-12.</li>
-                <li>Simple yet intuitive user interface for easy navigation and accessibility.</li>
-                <li>Progress tracking system to monitor learning achievements and encourage continued engagement.</li>
-                <li><strong>Multi-language support:</strong> Comprehensive localization system supporting multiple languages to reach global audiences.</li>
-            </ul>
-
-            <p><strong>Target Audience & Market Research</strong></p>
-            <ul>
-                <li><strong>Primary Users:</strong> Children aged 6-12 seeking interactive learning experiences in
-                    science and nature.</li>
-                <li><strong>Secondary Users:</strong> Parents, educators, and schools looking for engaging educational
-                    content.</li>
-                <li><strong>Global Reach:</strong> Multi-language localization enables accessibility for international markets and diverse communities.</li>
-                <li>Addresses the growing market demand for educational games that combine entertainment with learning
-                    value.</li>
-                <li>Designed for digital platforms including mobile apps and web, adaptable for classroom and home
-                    environments.</li>
-            </ul>
-
-            <p><strong>Content Creation & Assets</strong></p>
-            <ul>
-                <li>Custom 2D sprites and animations created for three distinct environments: space, ocean, and jungle
-                    themes.</li>
-                <li>AI-assisted visual asset creation using tools like Leonardo AI and MidJourney for planets, marine
-                    life, and wildlife.</li>
-                <li>Generated immersive sound effects and background music with AI-driven audio synthesis tools.</li>
-                <li>Educational content research and implementation to ensure scientific accuracy and age-appropriate
-                    learning.</li>
-            </ul>
-        </div>
-
-    </div>
-
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
-        crossorigin="anonymous"></script>
-
-    <script src="main.js"></script>
+        </section>
+        <nav class="case-end" aria-label="Portfolio links">
+            <a class="text-link" href="index.html#selected-projects">Back to projects</a>
+        </nav>
+    </main>
+    <footer class="site-footer">
+        <div class="wrap">Tornike Shatberashvili · Paris, France</div>
+    </footer>
 </body>
-
 </html>
