@@ -18,8 +18,6 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&amp;display=swap">
     <link rel="stylesheet" href="main.css">
-    <link rel="stylesheet" href="ai-source-control.css">
-    <script src="ai-source-control.js" defer></script>
     <script src="main.js" defer></script>
 </head>
 <body>
@@ -35,157 +33,56 @@
         </div>
     </header>
     <main class="wrap" id="content" tabindex="-1">
-        <header class="case-head asc-intro">
-            <nav class="asc-jumps" aria-label="Case study">
-                <a href="index.html#selected-projects">All projects</a>
-                <a href="#walkthrough"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 2v12l10-6z" fill="currentColor"/></svg>Watch the walkthrough · 0:41</a>
-            </nav>
-            <div class="asc-identity">
-                <svg class="asc-mark" viewBox="0 0 40 40" aria-hidden="true">
-                    <rect width="40" height="40" rx="10" fill="#5b55dd"/>
-                    <path d="M12 11v18c0-11 16-7 16-18" stroke="#fff" fill="none" stroke-width="3"/>
-                    <g stroke="#fff" stroke-width="2.8" fill="#5b55dd">
-                        <circle cx="12" cy="11" r="3.2"/><circle cx="12" cy="29" r="3.2"/><circle cx="28" cy="11" r="3.2"/>
-                    </g>
-                </svg>
-                <div>
-                    <h1>AI Source Control</h1>
-                    <p class="project-meta">Independent macOS Git client · In&nbsp;development</p>
-                </div>
-            </div>
-            <p class="lead">One branch hides dismissed reminders. The other keeps them visible until the user responds. What if the user dismisses a reminder that still needs an answer?</p>
+        <header class="case-head">
+            <p class="breadcrumb"><a href="index.html#selected-projects">All projects</a></p>
+            <p class="project-meta">Independent project · macOS · In&nbsp;development</p>
+            <h1>AI Source Control</h1>
+            <p class="lead">I built a desktop Git client for reviewing changes, managing branches and resolving merge conflicts. The hardest part was deciding when AI has enough evidence to suggest a fix and when it should stop.</p>
         </header>
-
-        <section class="merge-demo" aria-labelledby="review-title" data-state="ready" hidden>
-            <div class="demo-bar">
-                <h2 id="review-title">
-                    <svg class="demo-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="18" r="3"/><path d="M6 9v12M6 9c0 6 3 9 9 9"/></svg>
-                    Merge review
-                </h2>
-                <span>Scripted example</span>
-            </div>
-            <div class="policy">
-                <div class="policy-head">
-                    <strong><svg class="demo-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6C9 4 5 4 2 5v14c3-1 7-1 10 1 3-2 7-2 10-1V5c-3-1-7-1-10 1v14"/></svg>handbook.md</strong>
-                    <div class="demo-actions">
-                        <button type="button" data-remove>Remove rule</button>
-                        <button type="button" data-change>Change rule</button>
-                    </div>
-                </div>
-                <p class="rule-text" aria-live="polite"></p>
-            </div>
-            <div class="diff-head">
-                <strong><svg class="demo-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H5v20h14V7l-5-5v5h5M10 12l-2 2 2 2m4-4 2 2-2 2"/></svg>activity.py</strong>
-                <span data-version></span>
-            </div>
-            <div class="demo-diff">
-                <div class="before"><span aria-hidden="true">−</span><code><span class="visually-hidden">On main </span>return recent and not dismissed</code></div>
-                <div class="after"><span aria-hidden="true">+</span><code></code></div>
-            </div>
-            <div class="demo-footer">
-                <div class="verdict" role="status" aria-atomic="true">
-                    <span class="signal" aria-hidden="true"></span>
-                    <div><strong data-outcome></strong><div data-note></div></div>
-                </div>
-                <div class="demo-actions">
-                    <button type="button" data-cancel hidden>Cancel</button>
-                    <button type="button" data-action></button>
-                </div>
-            </div>
-        </section>
-        <noscript>
-            <section class="case-section">
-                <h2>One conflict, three outcomes</h2>
-                <p>Change the rule in the project handbook to see the expected result for each test case.</p>
-                <fieldset class="merge-example">
-                    <legend>Handbook rule</legend>
-                    <input type="radio" id="pending" name="policy" checked>
-                    <label for="pending">Pending wins</label>
-                    <input type="radio" id="dismissal" name="policy">
-                    <label for="dismissal">Dismissal wins</label>
-                    <input type="radio" id="missing" name="policy">
-                    <label for="missing">No rule given</label>
-                    <div class="merge-outcome" role="status">
-                        <p class="pending"><strong>Show the reminder.</strong> It stays visible until the user responds, even if they dismissed it.<code>return pending or (recent and not dismissed)</code></p>
-                        <p class="dismissal"><strong>Hide the reminder.</strong> A pending action can keep an old reminder visible only if the user hasn’t dismissed it.<code>return not dismissed and (recent or pending)</code></p>
-                        <p class="missing"><strong>Leave the conflict open.</strong> Both versions are valid Python. Ask the developer which rule takes priority before proposing a change.</p>
-                    </div>
-                </fieldset>
-            </section>
-        </noscript>
-        <p class="media-caption">This example runs in your browser with sample data. It never touches a repository or calls a model.</p>
-
-        <section class="asc-section" id="walkthrough" aria-labelledby="tour-title">
-            <h2 id="tour-title">From branch history to undo</h2>
-            <p>I built the client to keep the developer in control of each write. In this practice merge, three files conflict. I approve one resolution, check what Git staged and then restore the original conflict.</p>
-            <figure>
-                <div class="tour-player">
-                    <video controls playsinline preload="none" poster="images/ai-source-control-review.png" width="1800" height="1320" aria-label="AI Source Control practice merge walkthrough" aria-describedby="tour-caption">
-                        <source src="ai-source-control.mp4" type="video/mp4">
-                        <a href="ai-source-control.mp4">Open the MP4 walkthrough</a>
-                    </video>
-                    <button class="tour-play" type="button" hidden>
-                        <svg width="17" height="17" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 2v12l10-6z" fill="currentColor"/></svg>
-                        Play walkthrough · 0:41
-                    </button>
-                </div>
-                <figcaption class="media-caption" id="tour-caption">Real Git operations in a disposable repository. The desktop interface uses a scripted offline analyzer for this demo. Edited for timing, with on-screen captions and no audio.</figcaption>
+        <div class="media-feature">
+            <figure data-gallery>
+                <a class="media-frame" href="images/ai-source-control-review.png" data-gallery-item data-caption="The offline practice review shows the handbook rule, the full diff and the choice to skip or stage this file.">
+                    <img src="images/ai-source-control-review.png" alt="Merge review for activity.py with the handbook rule above the proposed diff and an Apply and stage button" width="2480" height="1664">
+                </a>
+                <figcaption class="media-caption">A real Git merge with scripted analysis in practice mode. <a href="images/ai-source-control-review.png">View full size</a></figcaption>
             </figure>
-            <div class="tour-links">
-                <a href="images/ai-source-control-review.png">Full-size screenshot</a>
-                <a href="ai-source-control.mp4">Open video</a>
-            </div>
-            <details class="transcript">
-                <summary>Read the walkthrough</summary>
-                <ol>
-                    <li><strong>0:00</strong> In History, the main branch hides dismissed cards. In Branches, the feature branch keeps pending actions visible.</li>
-                    <li><strong>0:08</strong> Merging the feature into main leaves three conflicts. I open <code>activity.py</code> and compare the changes.</li>
-                    <li><strong>0:14</strong> The offline analyzer finds the handbook rule. Pending actions take priority over dismissal and age.</li>
-                    <li><strong>0:21</strong> The proposed code keeps pending cards visible. Other cards must be recent and undismissed. I check the result and compare the full working file.</li>
-                    <li><strong>0:28</strong> I approve the diff. Git stages only <code>activity.py</code>. Two files remain unresolved.</li>
-                    <li><strong>0:32</strong> Recovery shows the original conflict and the approved change. I confirm undo separately. All three conflicts reopen without a merge commit.</li>
-                </ol>
-            </details>
+            <dl class="facts">
+                <dt>Role</dt><dd>Independent designer and developer</dd>
+                <dt>Desktop</dt><dd>React, TypeScript, Tauri and Rust</dd>
+                <dt>Backend</dt><dd>Python and Git</dd>
+                <dt>AI</dt><dd>Optional OpenAI analysis per file</dd>
+            </dl>
+        </div>
+        <section class="case-section">
+            <h2>One conflict, three outcomes</h2>
+            <p>One branch hides activity cards after a user dismisses them. Another keeps cards visible while an action is pending. Should a dismissed card reappear if the user still owes a response?</p>
+            <p>I turned that question into three test cases. The code stays the same. Change the rule in the project handbook to see the expected result.</p>
+            <fieldset class="merge-example">
+                <legend>Handbook rule</legend>
+                <input type="radio" id="pending" name="policy" checked>
+                <label for="pending">Pending wins</label>
+                <input type="radio" id="dismissal" name="policy">
+                <label for="dismissal">Dismissal wins</label>
+                <input type="radio" id="missing" name="policy">
+                <label for="missing">No rule given</label>
+                <div class="merge-outcome" role="status">
+                    <p class="pending"><strong>Show the card.</strong> It stays visible until the user responds, even if they dismissed it.<code>return pending or (recent and not dismissed)</code></p>
+                    <p class="dismissal"><strong>Hide the card.</strong> A pending action can keep an old card visible only if the user hasn’t dismissed it.<code>return not dismissed and (recent or pending)</code></p>
+                    <p class="missing"><strong>Leave the conflict open.</strong> Both versions are valid Python. Ask the developer which rule takes priority before proposing a change.</p>
+                </div>
+            </fieldset>
         </section>
-
-        <section class="asc-section" aria-labelledby="system-title">
-            <h2 id="system-title">Inside the client</h2>
-            <p>I separated the code that proposes a merge from the service that can write it. When a developer approves a diff, the interface sends the proposal ID. The Python service already holds the reviewed text.</p>
-            <figure class="architecture">
-                <ol aria-label="How an approved change reaches Git">
-                    <li><strong>React</strong><span>TypeScript</span><p>Show the diff and collect approval.</p></li>
-                    <li><strong>Tauri</strong><span>Rust</span><p>Pass the ID to the local Python process.</p></li>
-                    <li><strong>Review service</strong><span>Python</span><p>Recheck the proposal and save a backup.</p></li>
-                    <li><strong>Git</strong><span>Local repository</span><p>Stage the approved file. Leave the merge open.</p></li>
-                </ol>
-                <figcaption class="media-caption">The approval path for a single file. Creating the merge commit is a separate action.</figcaption>
-            </figure>
-            <div class="engineering">
-                <section>
-                    <h3>Finding evidence</h3>
-                    <p>In the practice example, neither branch says which rule wins. The first analysis requests a search for “Pending actions”. The second uses the matching line from <code>handbook.md</code>. My retrieval pipeline can also look up symbol definitions and search by meaning, with a limit of three analysis calls.</p>
-                </section>
-                <section>
-                    <h3>Structuring AI responses</h3>
-                    <p>I validate each response as a proposed file, a choice between alternatives or a request for missing context. If a new API has no documented write guarantee, the analyzer can leave the conflict open. A suggestion never authorizes a write.</p>
-                </section>
-                <section>
-                    <h3>Protecting local work</h3>
-                    <p>In one test I changed only the handbook. The service rejected the old proposal even though the code stayed the same. It also checks the working file and Git state before writing. Recovery can restore the conflict after a restart if the merge, file and index still match.</p>
-                </section>
-                <section>
-                    <h3>Choosing what leaves the Mac</h3>
-                    <p>Local repositories open read-only. Write access lasts one session. The optional OpenAI path asks separately for each file and sends its common base and two branch versions in one request. This path uses no repository search or embeddings.</p>
-                </section>
-            </div>
+        <section class="case-section">
+            <h2>What approval means</h2>
+            <p>In one test, I changed the handbook while leaving the code untouched. The app rejected the old proposal. Approving it would have applied a rule that no longer existed.</p>
+            <p>To catch that kind of change, I built a Python service that keeps each proposal with the file, Git state and evidence behind it. The developer reviews the full diff in React and approves the proposal by ID. The service rechecks those inputs before staging just that file. A separate undo can restore the conflict after a restart if the merge is still open and the file and index are unchanged.</p>
+            <p>Local repositories open read-only. Write access lasts one session. OpenAI analysis requires separate consent for each file and sends only its common base and the two branch versions.</p>
         </section>
-
-        <section class="case-section" id="evaluation">
-            <h2>How I test the answers</h2>
-            <p>I built a benchmark of <strong>30 Git conflicts</strong> to measure when more context helps. It compares the file alone, the file with definition and text search, and the same setup with semantic search added. I score incorrect proposals separately from appropriate decisions to leave a conflict open.</p>
-            <p><strong>Offline scoring test.</strong> A script copied one side of a conflict whenever it found evidence. All 38 proposals across the test runs passed Python syntax checks. The benchmark flagged all 38 as incorrect, including merges that silently dropped the other branch’s changes.</p>
-            <p><strong>Live integration check.</strong> One branch changed an accent color to red and the other to blue. In one OpenAI request, the model returned both choices for review. Measuring model accuracy across the full benchmark is still ahead.</p>
-            <a class="text-link" href="https://github.com/Shatbera/ai-source-control/tree/main/experiments">Explore the early experiments on GitHub</a>
+        <section class="case-section">
+            <h2>How I test a proposed merge</h2>
+            <p>I built a benchmark of <strong>30 Git conflicts</strong> to test whether searching the repository improves a merge. For each conflict, I compare the file alone, the file with definition and text search, and the same setup with semantic search added. I score incorrect proposals and appropriate requests for more context separately.</p>
+            <p>To test the scoring rules offline, I used a script that copied one side of the conflict whenever it found evidence. All 38 proposals passed Python syntax checks. The benchmark flagged all 38 as incorrect, including changes that silently dropped the other branch’s edits.</p>
+            <p>In a separate live OpenAI check, one branch changed an accent color to red and the other to blue. The model offered both choices and left the decision to the developer. I haven’t yet measured model accuracy across the benchmark.</p>
         </section>
         <nav class="case-end" aria-label="Portfolio links">
             <a class="text-link" href="index.html#selected-projects">Back to projects</a>
