@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <title>AI Source Control branch icon and a Python diff</title>
+  <defs>
+    <linearGradient id="paper" x2="1" y2="0.75">
+      <stop stop-color="#ddd7ce"/>
+      <stop offset=".34" stop-color="#fbf1df"/>
+      <stop offset=".82" stop-color="#ede1d8"/>
+    </linearGradient>
+    <linearGradient id="lilac" x1="0" y1="1" x2=".7" y2="0">
+      <stop stop-color="#9886cd"/>
+      <stop offset=".58" stop-color="#d3c8f7"/>
+      <stop offset="1" stop-color="#aaa2dd"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="0" x2=".35" y2="1">
+      <stop stop-color="#333343"/>
+      <stop offset="1" stop-color="#171723"/>
+    </linearGradient>
+    <linearGradient id="violet" x1="0" y1="0" x2=".5" y2="1">
+      <stop stop-color="#857afc"/>
+      <stop offset=".53" stop-color="#5b55dd"/>
+      <stop offset="1" stop-color="#443cbf"/>
+    </linearGradient>
+    <filter id="shadow" x="-60%" y="-60%" width="240%" height="240%">
+      <feDropShadow dx="8" dy="30" stdDeviation="30" flood-color="#242040" flood-opacity=".3"/>
+      <feDropShadow dx="2" dy="5" stdDeviation="5" flood-color="#2b1e5b" flood-opacity=".2"/>
+    </filter>
+  </defs>
+  <path fill="url(#paper)" d="M0 0h1200v800H0z"/>
+  <path fill="url(#lilac)" d="M875 0h325v800H265C606 627 595 213 875 0Z"/>
+  <g transform="translate(475 125) rotate(7 350 235)">
+    <rect width="865" height="477" rx="38" fill="url(#ink)" stroke="#efeef8" stroke-opacity=".7" stroke-width="3" filter="url(#shadow)"/>
+    <circle cx="57" cy="51" r="13" fill="#ff716a"/>
+    <circle cx="101" cy="51" r="13" fill="#ffca58"/>
+    <circle cx="145" cy="51" r="13" fill="#64da8b"/>
+    <path d="M0 101H835" stroke="#494858" stroke-width="3"/>
+    <path d="M0 223H865v88H0z" fill="#512c39"/>
+    <path d="M0 311H865v88H0z" fill="#1c4239"/>
+    <g font-family="Menlo, Consolas, monospace" font-size="48" fill="#f4f1ff">
+      <text x="260" y="65" font-size="39" fill="#d0cddd">theme.py</text>
+      <text x="94" y="187"><tspan fill="#daabff">def</tspan> <tspan fill="#a9caff">accent</tspan>():</text>
+      <text x="35" y="283" fill="#ffa6b6">−<tspan x="153" fill="#e9b6fc">return </tspan><tspan fill="#ffc1ca">'red'</tspan></text>
+      <text x="35" y="371" fill="#8bf5c5">+<tspan x="153" fill="#e9b6fc">return </tspan><tspan fill="#9af1ca">'blue'</tspan></text>
+    </g>
+  </g>
+  <g transform="translate(118 249) rotate(-9 142 142)">
+    <rect width="284" height="284" rx="71" fill="url(#violet)" stroke="#f4edff" stroke-width="3" filter="url(#shadow)"/>
+    <g transform="scale(7.1)" stroke="white">
+      <path d="M12 11v18c0-11 16-7 16-18" fill="none" stroke-width="3"/>
+      <g fill="#5b55dd" stroke-width="2.8">
+        <circle cx="12" cy="11" r="3.2"/>
+        <circle cx="12" cy="29" r="3.2"/>
+        <circle cx="28" cy="11" r="3.2"/>
+      </g>
+    </g>
+  </g>
+</svg>

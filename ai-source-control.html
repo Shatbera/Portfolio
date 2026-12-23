@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AI Source Control | Tornike Shatberashvili</title>
+    <meta name="description" content="A macOS Git client for AI-assisted merge review. Explore a conflict where one sentence in a handbook changes the right answer.">
+    <meta name="theme-color" content="#f8f6f1">
+    <link rel="canonical" href="https://tornikeshatberashvili.com/ai-source-control.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="AI Source Control | Tornike Shatberashvili">
+    <meta property="og:description" content="A macOS Git client for AI-assisted merge review. Explore a conflict where one sentence in a handbook changes the right answer.">
+    <meta property="og:url" content="https://tornikeshatberashvili.com/ai-source-control.html">
+    <meta property="og:image" content="https://tornikeshatberashvili.com/images/ai-source-control-review.png">
+    <meta property="og:image:alt" content="AI Source Control showing a handbook rule and the proposed Python change for a merge conflict.">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&amp;display=swap">
+    <link rel="stylesheet" href="main.css">
+    <script src="main.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#content">Skip to content</a>
+    <header class="site-header">
+        <div class="site-bar wrap">
+            <a class="site-name" href="index.html">Tornike Shatberashvili</a>
+            <nav class="site-nav" aria-label="Main navigation">
+                <a href="index.html#selected-projects">Projects</a>
+                <a href="Tornike_Shatberashvili_CV.pdf">CV</a>
+                <a href="index.html#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+    <main class="wrap" id="content" tabindex="-1">
+        <header class="case-head">
+            <p class="breadcrumb"><a href="index.html#selected-projects">All projects</a></p>
+            <p class="project-meta">Independent project · macOS · In&nbsp;development</p>
+            <h1>AI Source Control</h1>
+            <p class="lead">I built a desktop Git client for reviewing changes, managing branches and resolving merge conflicts. The hardest part was deciding when AI has enough evidence to suggest a fix and when it should stop.</p>
+        </header>
+        <div class="media-feature">
+            <figure data-gallery>
+                <a class="media-frame" href="images/ai-source-control-review.png" data-gallery-item data-caption="The offline practice review shows the handbook rule, the full diff and the choice to skip or stage this file.">
+                    <img src="images/ai-source-control-review.png" alt="Merge review for activity.py with the handbook rule above the proposed diff and an Apply and stage button" width="2480" height="1664">
+                </a>
+                <figcaption class="media-caption">A real Git merge with scripted analysis in practice mode. <a href="images/ai-source-control-review.png">View full size</a></figcaption>
+            </figure>
+            <dl class="facts">
+                <dt>Role</dt><dd>Independent designer and developer</dd>
+                <dt>Desktop</dt><dd>React, TypeScript, Tauri and Rust</dd>
+                <dt>Backend</dt><dd>Python and Git</dd>
+                <dt>AI</dt><dd>Optional OpenAI analysis per file</dd>
+            </dl>
+        </div>
+        <section class="case-section">
+            <h2>One conflict, three outcomes</h2>
+            <p>One branch hides activity cards after a user dismisses them. Another keeps cards visible while an action is pending. Should a dismissed card reappear if the user still owes a response?</p>
+            <p>I turned that question into three test cases. The code stays the same. Change the rule in the project handbook to see the expected result.</p>
+            <fieldset class="merge-example">
+                <legend>Handbook rule</legend>
+                <input type="radio" id="pending" name="policy" checked>
+                <label for="pending">Pending wins</label>
+                <input type="radio" id="dismissal" name="policy">
+                <label for="dismissal">Dismissal wins</label>
+                <input type="radio" id="missing" name="policy">
+                <label for="missing">No rule given</label>
+                <div class="merge-outcome" role="status">
+                    <p class="pending"><strong>Show the card.</strong> It stays visible until the user responds, even if they dismissed it.<code>return pending or (recent and not dismissed)</code></p>
+                    <p class="dismissal"><strong>Hide the card.</strong> A pending action can keep an old card visible only if the user hasn’t dismissed it.<code>return not dismissed and (recent or pending)</code></p>
+                    <p class="missing"><strong>Leave the conflict open.</strong> Both versions are valid Python. Ask the developer which rule takes priority before proposing a change.</p>
+                </div>
+            </fieldset>
+        </section>
+        <section class="case-section">
+            <h2>What approval means</h2>
+            <p>In one test, I changed the handbook while leaving the code untouched. The app rejected the old proposal. Approving it would have applied a rule that no longer existed.</p>
+            <p>To catch that kind of change, I built a Python service that keeps each proposal with the file, Git state and evidence behind it. The developer reviews the full diff in React and approves the proposal by ID. The service rechecks those inputs before staging just that file. A separate undo can restore the conflict after a restart if the merge is still open and the file and index are unchanged.</p>
+            <p>Local repositories open read-only. Write access lasts one session. OpenAI analysis requires separate consent for each file and sends only its common base and the two branch versions.</p>
+        </section>
+        <section class="case-section">
+            <h2>How I test a proposed merge</h2>
+            <p>I built a benchmark of <strong>30 Git conflicts</strong> to test whether searching the repository improves a merge. For each conflict, I compare the file alone, the file with definition and text search, and the same setup with semantic search added. I score incorrect proposals and appropriate requests for more context separately.</p>
+            <p>To test the scoring rules offline, I used a script that copied one side of the conflict whenever it found evidence. All 38 proposals passed Python syntax checks. The benchmark flagged all 38 as incorrect, including changes that silently dropped the other branch’s edits.</p>
+            <p>In a separate live OpenAI check, one branch changed an accent color to red and the other to blue. The model offered both choices and left the decision to the developer. I haven’t yet measured model accuracy across the benchmark.</p>
+        </section>
+        <nav class="case-end" aria-label="Portfolio links">
+            <a class="text-link" href="index.html#selected-projects">Back to projects</a>
+        </nav>
+    </main>
+    <footer class="site-footer">
+        <div class="wrap">Tornike Shatberashvili · Paris, France</div>
+    </footer>
+</body>
+</html>
